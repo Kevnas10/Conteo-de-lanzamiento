@@ -1,0 +1,132 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./images/reloj-de-mano.png">
+        <link rel="stylesheet" href="style.css">
+        <style>
+    @import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Roboto+Condensed:wght@100..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+    </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <title>SmarWacht</title>
+    </head>
+    <body>
+        <header>
+            <div class="barra-de-navegacion">
+                <input class="barra-de-busqueda" type="search" name="" id="barra"  placeholder="Busquemos el modelo que quieras">
+                <div class="modelo" id="modelo"></div>
+            </div>
+        </header>
+    <main>
+        <h1 class="titulo-incial" data-aos="fade-up" id="linea">Nuevo Modelo</h1>
+        <div class="cuenta" data-aos="fade-up" id="regresivo"></div>
+        <video class="video-presentacion " data-aos="fade-up" id="video" src="./images/HUAWEI WATCH FIT 4 Pro - Aviation-Grade - Huawei Mobile (1080p, h264).mp4" autoplay muted loop></video>
+
+    <p class="titulo-secundario " data-aos="fade-up">Ahora mas potente que nunca</p>
+    <div class="contenedor-caracteristicas">
+        <img class="imagen-reloj " id="imagenPrincipal" data-aos="fade-left" data-imagen="./images/HUAWEI WATCH 5 e WATCH FIT 4 Pro_ Análise Completa dos Novos Smartwatches.jpg" src="./images/HUAWEI WATCH 5 e WATCH FIT 4 Pro_ Análise Completa dos Novos Smartwatches.jpg" alt="Reloj">
+        <div class="linea-verde"></div>
+        <div class="menu-descriptivo ">
+            <h3 class="caracteristicas " data-aos="fade-up">Características:</h3>
+            <ul data-aos="fade-left">
+                <li>-Cuerpo de aluminio súperresistente de 550 MPa</li>
+                <li>-Pantalla de zafiro9.</li>
+                <li>-Bisel de aleación de titanio.</li>
+                <li>-Navegacion precisa.</li>
+                <li>-Y mucho mas</li>
+            </ul>
+        </div>
+    </div>
+        <div>
+            <p class="texto-de-colores ">Diferentes gama de colores</p>
+                <section class="cards">
+                <div >
+                <img class="card-verde " data-aos="fade-right" id="cambioColoresVerde" data-imagen="./images/descarga (2).jpg" src="./images/descarga (2).jpg" alt="">
+                <p>Verde</p>   
+                </div>
+                <div>
+                <img class="card-azul " id="cambioColoresBlanco" data-aos="fade-right" data-imagen="./images/ChatGPT Image 2 nov 2025, 20_00_54.png" src="./images/ChatGPT Image 2 nov 2025, 20_00_54.png" alt="">
+                <p>Blanco</p>       
+                </div>
+                <div>
+                <img class="card-negro " id="cambioColoresNegro" data-aos="fade-right" data-imagen="./images/ChatGPT Image 2 nov 2025, 20_00_07.png" src="./images/ChatGPT Image 2 nov 2025, 20_00_07.png" alt="">
+                <p>Negro</p>
+                </div>
+                </section>
+        </div>
+        <div class="deco-alta">
+            <div class="linea-arriba "></div>
+            <div class="texto-final ">
+                <p>¿Que estas esperando para que sea tuyo?</p>
+            </div>
+            <div class="botonnn oculto-scroll">
+                <button class="boton-quiero" id="alerta" type="button"><strong>Avísame</strong></button>
+   
+            </div>
+<div class="oculto" id="oculto">
+    <div class="contenido-de-cuadro">
+           
+            <button type="button" class="cerrar" id="botonDeCerrar">x</button>
+             <h2 class="formu">Completa el formulario</h2>
+            <input class="texto-de-nombre" type="text" name="" id="">
+            <input class="texto-de-nombre" type="email" name="" id="">
+            <textarea class="texto-de-nombre" name="" id=""></textarea>
+            <button class="enviar" type="button">Enviar</button>
+    </div>
+</div>
+      
+            <div class="linea-abajo "></div>
+        </div> 
+    </main>
+    <footer>
+        <div class="logo">
+                <img src="" alt="logo">
+        </div>
+        <div class="dibu">
+            <img class="iconos" src="./images/correo.png" alt="icono-de-correo" > 
+                    <div class="linea-chiquita"></div>
+            <p class="texto"> Podes Contactarte con nosotros por <br>cualquier duda 
+                que necesites.
+            </p>
+        </div>
+        <div class="dibu">
+            <img class="iconos" src="./images/corazon.png" alt="">
+            <div class="linea-chiquita"></div>
+            <p class="texto">Podes seguirnos<br>asi vez todo lo que subimos!</p>
+        </div>
+        <div class="dibu">
+            <img class="iconos" src="./images/comprobado.png" alt="">
+                <div class="linea-chiquita"></div>
+                <p class="texto">Suscribete para no perderte nada!</p>
+        
+        </div>
+        <div>
+            <input class="textt" type="email" name="" id="input-mail">
+            <button class="sus" type="button" id="input-boton" data-aos="zoom-in-up" >Suscribete</button>
+            <div class="mensaje" id="mensaje-alerta" ></div> <!-- Mensaje que se mostrara si fue aceptado o error. -->
+        </div>
+
+
+
+
+
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+
+  AOS.init({
+  once: false,        // ❗ Permite animar todas las veces que aparezca en pantalla
+  mirror: true,       // ❗ Permite animar también al scrollear hacia ARRIBA
+  duration: 1200,     // Animación más lenta
+  easing: "ease-out-cubic",
+  offset: 120,
+  });
+
+
+
+</script>
+    <script src="main.js"></script>
+    </body>
+    </html>

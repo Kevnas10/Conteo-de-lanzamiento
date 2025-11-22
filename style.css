@@ -1,0 +1,341 @@
+
+
+body{
+    margin: 0;
+    box-sizing: border-box;
+    background-color:#fffdee ;
+      font-family: "Alan Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.barra-de-navegacion{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color: #0c342c;
+    height: 200px;
+    width: auto;
+    border-radius: 0 0 15px 15px;
+    position: relative;
+}
+.barra-de-busqueda{
+    height: 30%;
+    width: 40%;
+    border-radius: 15px;
+    border: 2px solid #add22d;
+    background-color: #076653;
+    font-size: 20px;
+    color:white;
+    display: flex;
+    text-align: center;
+    font-family: "Alan Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+.titulo-incial{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    text-decoration: underline #add22d 3px ;
+    color: #076653;
+}
+.video-presentacion{
+    height: 70%;
+    margin-left: 300px;
+    width: 70%;
+    border-radius: 15px;
+}
+
+.titulo-secundario{
+    text-align: center;
+    color: #076653;
+    font-size: 30px;
+}
+.contenedor-caracteristicas{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 0;
+    padding: 50px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.linea-verde{
+    height: 400px;
+    width: 10px;
+    background-color: #add22d;
+    border-radius: 15px;
+    margin: 0 15px;
+}
+.imagen-reloj{
+    border-radius: 50px;
+    height: 500px;
+}
+.menu-descriptivo{
+    font-size: 20px;
+    margin: 5px;
+}
+.caracteristicas{
+    margin-bottom: 20px;
+    color: #076653;
+}
+li{
+    gap:5px;
+    color:#076653;
+    margin-bottom:60px;
+}
+
+
+/* Diferentes colores */
+.texto-de-colores{
+    text-align: center;
+    font-size: 30px;
+    color:#0c342c;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 50px;
+}
+.cards img{
+    height: 500px;
+    width: 500px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+.cards p{
+    text-align: center;
+    font-size: 30px;
+    background-color: white;
+    border-radius: 20px;
+    color: #0c342c;
+}
+.texto-final{
+    margin-top: 200px;
+    text-align: center;
+    font-size: 30px;
+    color: #0c342c;
+}
+.linea-arriba{
+    height: 100px;
+    width: 40%;
+    background-color: #076653;
+    border-radius: 0 20px 20px 0;
+}
+.botonnn{
+    display: flex;
+    justify-content: center;
+}
+.boton-quiero{
+    font-size: 30px;
+    height: 100px;
+    width: 300px;
+    border-radius: 30px;
+    background-color: #0c342c;
+    color: #076653;
+}
+.boton-quiero:hover{
+    cursor: pointer;
+}
+
+.linea-abajo{
+    height: 100px;
+    width: 40%;
+    background-color: #076653;
+    display: flex;
+    margin-left: 1143px;
+    border-radius: 20px 0 0 20px;
+    margin-top: 200px;
+}
+footer{
+    background-color: #0c342c;
+    padding:100px;
+    margin-top: 50px;
+    border-radius: 15px 15px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer img{
+    height: 50px;
+    display: flex;
+    
+}
+.dibu{
+    display: flex;
+    margin-left: 15px;
+
+}
+.iconos{
+    margin-right: 20px;
+    justify-content: center;
+}
+.mini{
+    display: flex;
+    flex-direction: column;
+}
+.linea-chiquita{
+    height: 60px;
+    width: 3px;
+    background-color: #076653;
+}
+.texto{
+    color:white;
+    margin-left: 10px;
+}
+.textt{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30px;
+    height: 30px;
+    border-radius: 10px;
+}
+.sus{
+    margin-top: 20px;
+    margin-left: 80px;
+    height: 50px;
+    width: 90px;
+    border-radius: 30px;
+}
+@media(max-width: 768px) {
+  .video-presentacion{
+    margin-left: 50px;
+  } 
+  .cards{
+    flex-direction: column;
+  }
+  .footer{
+    height: 5%;
+    width: 5%;
+  }
+  .barra-de-busqueda{
+    height: 40px;
+    width: 80%;
+  }
+  .imagen-reloj{
+    height: 200px;
+    width: 50%;
+  }
+  footer{
+    flex-direction: column;
+    padding: 15px 40px;
+    gap: 15px;
+  }
+  .iconos{
+    height: 30px;
+  }
+  .texto{
+    font-size: 10px;
+  }
+  .sus{
+    margin-right: 20px;
+  }
+  .linea-abajo{
+    margin-left: 60%;
+  }
+}
+
+
+/* Botont de alerta oculto */
+.oculto{
+    display: none;
+    background-color: rgba(0,0,0,0.2);
+    margin-top: 50px;
+    margin-left: 25%;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 50vw;
+     height: 70vh;
+     z-index: 9999;
+    border-radius: 100px;
+}
+.contenido-de-cuadro{
+    width: 500px;
+    height: auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 190px;
+}
+.texto-de-nombre{
+    height: 50px;
+    width: 100%;
+    margin-right: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+.cerrar{
+    width: 60px;
+    height: 40px;
+    margin-top: 150px;
+    border-radius:15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40vh;
+    font-size: 20px;
+}   
+.formu{
+    display: flex;
+    justify-content: center;
+}
+.enviar{
+    height: 50px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* Barra de busqueda */
+.modelo{
+    background-color: white;
+    height: 170px;
+    width:40%;
+    top: 13%;
+    border-radius:15px ;
+    position: fixed; /* El absolut hace que lo puedas mover como quieras y es mas se pone por encima que va ir en java */
+    display: none;
+}
+
+/* Animacion de cambio de card */
+.imagen-reloj{
+    transition: opacity 0.3s ease;}
+.fade-in{
+    animation: fadeIn 0.5s;
+}
+@keyframes fadeIn{
+    from{opacity: 0;}
+    to{opacity: 1;}
+}
+
+/* Mensaje de mail */
+.mensaje{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+
+}
+
+/* Contador */
+
+.cuenta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    margin:30px auto ;
+    background-color: aliceblue;
+    height:100px;
+    max-width: 600px;
+    border-radius: 500px;
+}
